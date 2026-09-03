@@ -1,6 +1,8 @@
-# Welcome to your Expo app 👋
+# TROUBLESHOOTING:
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+"An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):"
+
+Type in console: ```xcrun simctl erase all``` and/or delete Expo Go 
 
 ## Get started
 
